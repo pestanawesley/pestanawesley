@@ -15,7 +15,7 @@ tooling. I care about shipping things that work offline, read in plain language,
 | Project | What it is | Stack |
 |---|---|---|
 | [**quant-trading-lab**](https://github.com/pestanawesley/quant-trading-lab) | Quantitative trading research: backtest, Sharpe, Monte Carlo, walk‑forward over real market data — the AI proposes strategies, the code computes every number | Python · pandas · numpy · Flask |
-| [**consorcio-simulator**](https://github.com/pestanawesley/consorcio-simulator) | Two‑audience consortium simulator as a single offline HTML file, with a zero‑dependency financial engine and hand‑rolled SVG charts | React · TypeScript · Tailwind · Vite |
+| **consorcio-simulator** *(private — live demo on request)* | Two‑audience consortium simulator as a single offline HTML file, with a zero‑dependency financial engine and hand‑rolled SVG charts | React · TypeScript · Tailwind · Vite |
 | [**crypto-radar**](https://github.com/pestanawesley/crypto-radar) | Dependency‑free live crypto market radar — Python standard library only, real Crypto.com REST data | Python (stdlib) |
 
 ## How I work
